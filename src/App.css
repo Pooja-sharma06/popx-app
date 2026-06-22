@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f7f7f7;
+}
+
+.card {
+  width: 350px;
+  text-align: center;
+}
+
+.card h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.card p {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #6c25ff;
+  color: white;
+}
+
+.btn-secondary {
+  background: #cebafb;
+}
